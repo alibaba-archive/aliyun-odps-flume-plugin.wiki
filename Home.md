@@ -10,8 +10,13 @@ To get started using this plugin, you will need two things:
 
 ### Download and Deploy
 
-- Download the package
-- Move the folder **odps_sink** to the plugin directory of Flume (i.e., **{YOUR_FLUME_INSTALLATION}/plugin.d/**)
+- Download the package and unzip ([Link](https://github.com/aliyun/aliyun-odps-flume-plugin/archive/master.zip)).
+- Move the folder **odps_sink** to the plugin directory of Flume (i.e., **{YOUR_FLUME_INSTALLATION}/plugin.d/**):
+
+```
+$ mkdir {YOUR_FLUME_INSTALLATION}/plugins.d
+$ mv odps_sink/ {YOUR_FLUME_INSTALLATION}/plugins.d/
+```
 
 ### Use the Sink in Flume
 
