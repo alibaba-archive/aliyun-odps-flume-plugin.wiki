@@ -8,7 +8,7 @@ type|-|The component type name, needs to be `com.aliyun.odps.flume.sink.OdpsSink
 accessID|-|Aliyun account accessID
 accessKey|-|Aliyun account accessKey
 odps.endPoint|http://service.odps.aliyun.com/api|ODPS endpoint. For applications running on Aliyun ECS, use http://odps-ext.aiyun-inc.com/api, otherwise, use http://service.odps.aliyun.com/api
-odps.datahub.endPoint|http://dh.odps.aliyun.com|Datahub upload endpoint. For applications running on Aliyun ECS, use http://dh-ext.odps.aliyun-inc.com, otherwise, use http://dh.odps.aliyun.com. (Note: if DNS error occured, the IP address can also be used)
+odps.datahub.endPoint|http://dh.odps.aliyun.com|Datahub upload endpoint. For applications running on Aliyun ECS, use http://dh-ext.odps.aliyun-inc.com, otherwise, use http://dh.odps.aliyun.com. (Note: if DNS error occured, the corresponding IP address can be used instead)
 odps.project|-|ODPS project name
 odps.table|-|ODPS table name
 odps.partition|-|Comma separate list of partition values identifying the partition to write to. May contain escape sequences. E.g: If the table is partitioned by (continent: string, country :string, time : string) then ‘Asia,India,2014-02-26-01-21’ will indicate continent=Asia,country=India,time=2014-02-26-01-21
