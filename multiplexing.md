@@ -52,8 +52,8 @@ a1.sources.r1.selector.mapping.BEIJING = c2
 
 ```
 a1.sinks.k1.type = com.aliyun.odps.flume.sink.OdpsSink
-a1.sinks.k1.accessID = 0igyuesbt95xsg1dgb034m4t
-a1.sinks.k1.accessKey = BCbR2dkMbl+5qP3ZFNKwFSiyEBM=
+a1.sinks.k1.accessID = xxxxx
+a1.sinks.k1.accessKey = xxxxx
 a1.sinks.k1.odps.endPoint = http://service.odps.aliyun.com/api
 a1.sinks.k1.odps.datahub.endPoint = http://dh.odps.aliyun.com
 a1.sinks.k1.odps.project = odpstest
