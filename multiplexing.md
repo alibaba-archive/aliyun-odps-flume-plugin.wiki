@@ -68,8 +68,8 @@ a1.sinks.k1.shard.maxTimeOut = 60
 a1.sinks.k1.autoCreatePartition = true
 
 a1.sinks.k2.type = com.aliyun.odps.flume.sink.OdpsSink
-a1.sinks.k2.accessID = 0igyuesbt95xsg1dgb034m4t
-a1.sinks.k2.accessKey = BCbR2dkMbl+5qP3ZFNKwFSiyEBM=
+a1.sinks.k2.accessID = xxxxx
+a1.sinks.k2.accessKey = xxxxx
 a1.sinks.k2.odps.endPoint = http://service.odps.aliyun.com/api
 a1.sinks.k2.odps.datahub.endPoint = http://dh.odps.aliyun.com
 a1.sinks.k2.odps.project = odpstest
