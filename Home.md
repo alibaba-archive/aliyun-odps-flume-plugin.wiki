@@ -39,7 +39,7 @@ The ODPS sink should be available for Flume now. You can use this sink by set th
 
 - [Basic Example](basic-example)
 - [Custom Partition Values with Event Header](custom-partition)
-- [Multiplexing the Flow](multiplexing)
+- [Multiplexing the Flow](multiplex)
 
 ## Useful Links
 
