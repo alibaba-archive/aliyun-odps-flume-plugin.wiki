@@ -28,7 +28,7 @@ Serializer **DELIMITED** handles simple dilimited textual events.
 
 Name | Default | Description
 ---|---|---
-serializer.dilimiter|,|The field delimiter in the incoming data. To use special characters, surround them with double quotes like “|”
+serializer.dilimiter|,|The field delimiter in the incoming data. To use special characters, surround them with double quotes like “\t”
 serializer.fieldnames|-|The mapping from input fields to columns in odps table. Specified as a comma separated list (no spaces) of odps table columns names, identifying the input fields in order of their occurrence. To skip fields leave the column name unspecified. Eg. ‘time,,ip,message’ indicates the 1st, 3rd and 4th fields in input map to time, ip and message columns in the ODPS table.
 serializer.charset|UTF-8|The charset of the event body. Assumed by default to be UTF-8
 
