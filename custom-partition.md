@@ -25,7 +25,7 @@ CREATE TABLE hub_table_par (col3 STRING, col4 STRING)
 	HUBLIFECYCLE 1;
 ```
 
-下面将演示如何将以上日志文件导入Datahub表中。其中分区字段**pt**直接指定为`p1`；分区字段**district**指定为每条记录的第一个字段；从每条记录的第二个字段中解析出timestamp，并以`%y-%m-%d-%H-%M`的格式输出得到分区字段**dt** (Escape sequences的详细说明请参考[sink parameter](http://gitlab.alibaba-inc.com/tianli.tl/aliyun-odps-flume-plugin/wikis/sink-parameter)的介绍)。
+下面将演示如何将以上日志文件导入Datahub表中。其中分区字段**pt**直接指定为`p1`；分区字段**district**指定为每条记录的第一个字段；从每条记录的第二个字段中解析出timestamp，并以`%y-%m-%d-%H-%M`的格式输出得到分区字段**dt** (Escape sequences的详细说明请参考[sink parameter](https://github.com/aliyun/aliyun-odps-flume-plugin/wiki/sink-parameter)的介绍)。
 
 ## 向Event header中添加分区信息
 
