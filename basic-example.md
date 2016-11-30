@@ -36,19 +36,18 @@ a1.sources.r1.command = cat {YOUR_LOG_DIRECTORY}/test_basic.log
 
 # Describe the sink
 a1.sinks.k1.type = com.aliyun.datahub.flume.sink.DatahubSink
-a1.sinks.k1.datahub.accessID = {YOUR_ALIYUN_ODPS_ACCESS_ID}
-a1.sinks.k1.datahub.accessKey = {YOUR_ALIYUN_ODPS_ACCESS_KEY}
-a1.sinks.k1.datahub.endPoint = {YOUR_ALIYUN_ODPS_ACCESS_KEY}
+a1.sinks.k1.datahub.accessID = {YOUR_ALIYUN_DATAHUB_ACCESS_ID}
+a1.sinks.k1.datahub.accessKey = {YOUR_ALIYUN_DATAHUB_ACCESS_KEY}
+a1.sinks.k1.datahub.endPoint = {YOUR_ALIYUN_DATAHUB_ACCESS_KEY}
 a1.sinks.k1.datahub.project = test_project
 a1.sinks.k1.datahub.topic = test_topic
 a1.sinks.k1.batchSize = 1
 a1.sinks.k1.serializer = DELIMITED
 a1.sinks.k1.serializer.delimiter = ,
-a1.sinks.k1.serializer.fieldnames = c1,,
+a1.sinks.k1.serializer.fieldnames = c1,c2,
 a1.sinks.k1.serializer.charset = UTF-8
 a1.sinks.k1.shard.number = 1
 a1.sinks.k1.shard.maxTimeOut = 60
-a1.sinks.k1.autoCreatePartition = true
 
 # Use a channel which buffers events in memory
 a1.channels.c1.type = memory
@@ -60,7 +59,7 @@ a1.sources.r1.channels = c1
 a1.sinks.k1.channel = c1
 ```
 
-这里serializer配置指定了以逗号分隔的形式将输入源解析成三个字段，并忽略第二个字段。
+这里serializer配置指定了以逗号分隔的形式将输入源解析成三个字段，并忽略第三个字段。
 
 ### 启动Flume
 
